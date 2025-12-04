@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ValidationLib", "ValidationLib.csproj", "{D0C81773-BEDC-4DEE-9E04-FDB11B8874AE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ValidationLibTests", "..\ValidationLibTests\ValidationLibTests.csproj", "{798523DE-DAE4-44A1-BF89-7ADD3D76ACA2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D0C81773-BEDC-4DEE-9E04-FDB11B8874AE}.Debug|Any CPU.ActiveCfg = Release|Any CPU
+		{D0C81773-BEDC-4DEE-9E04-FDB11B8874AE}.Debug|Any CPU.Build.0 = Release|Any CPU
+		{D0C81773-BEDC-4DEE-9E04-FDB11B8874AE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D0C81773-BEDC-4DEE-9E04-FDB11B8874AE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{798523DE-DAE4-44A1-BF89-7ADD3D76ACA2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{798523DE-DAE4-44A1-BF89-7ADD3D76ACA2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{798523DE-DAE4-44A1-BF89-7ADD3D76ACA2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{798523DE-DAE4-44A1-BF89-7ADD3D76ACA2}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8294DD2F-DF8A-4CEE-B4C3-ABA7016F89C7}
+	EndGlobalSection
+EndGlobal
